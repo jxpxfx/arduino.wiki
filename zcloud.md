@@ -1,4 +1,4 @@
-//Configuration File Sample
+##Configuration File Sample
 `
 
 
@@ -53,7 +53,8 @@ String event - the string for the event
 float t - not being used
 
 `
-zcloud.updateMakerChannel(false, "motion_started", t);     
+    zcloud.updateMakerChannel(false, "motion_started", t);     
 `
 ## Read Dweet - Under construction :)
-`void ZCloud::retrieveDweet()`
+`
+    void ZCloud::retrieveDweet()`
