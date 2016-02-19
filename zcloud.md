@@ -1,0 +1,17 @@
+//Configuration File Sample
+
+//For this version, the zcloud will cycle through 3 networks in sequence trying to connect
+char* ssid[]     = {"network1","network2","network3"};
+char* password[] = {"pass1","pass2","pass3"};
+
+//thingspeak channel that will be used to store data
+char* thingspeakChannelId = "thingspeakChannelId";
+
+//key maker channel if you want to ifttt 
+char* keyMakerChannel = "keyMakerChannel ";
+
+//dweet id that will be used to store data
+char* dweetThing = "dweetThing";
+
+//dweet id that will be used to read data
+char* dweetThingRead = "dweetThingRead ";
