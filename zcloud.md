@@ -1,3 +1,6 @@
+A wrapper to make it easier to connect, send and receive data to/from thingspeak, makerchannel and dweet.
+Implementation for ESP8266 boards.
+
 ##Configuration File Sample
 
     //For this version, the zcloud will cycle through 3 networks in sequence trying to connect
