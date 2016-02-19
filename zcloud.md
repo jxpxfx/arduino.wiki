@@ -1,5 +1,5 @@
 //Configuration File Sample
-
+`
 //For this version, the zcloud will cycle through 3 networks in sequence trying to connect
 char* ssid[]     = {"network1","network2","network3"};
 char* password[] = {"pass1","pass2","pass3"};
@@ -15,9 +15,11 @@ char* dweetThing = "dweetThing";
 
 //dweet id that will be used to read data
 char* dweetThingRead = "dweetThingRead ";
+`
 
-How to update dweet:
+## How to update dweet:
 void ZCloud::updateDweet(String tsData)
+`
     String tsData = "isMotionDetected=";
     tsData += isMotionDetected;
     tsData += "&temperature=";
@@ -27,9 +29,10 @@ void ZCloud::updateDweet(String tsData)
     tsData += "&millis=";
     tsData += millis();
     zcloud.updateDweet(tsData);
-
-How to update thingspeak:
+`
+##How to update thingspeak:
 void ZCloud::updateThingspeak(String tsData)
+`
     String tsData = "field1=";
     tsData += isMotionDetected;
     tsData += "&field2=";
@@ -39,15 +42,16 @@ void ZCloud::updateThingspeak(String tsData)
     tsData += "&field4=";
     tsData += millis();
     zcloud.updateThingspeak(tsData);
+`
 
-How to update maker channel:
+##How to update maker channel:
 void ZCloud::updateMakerChannel(bool isFirstTime, String event, float t)
 bool isFirstTime - will be depreacted
 String event - the string for the event
 float t - not being used
 
-
+`
 zcloud.updateMakerChannel(false, "motion_started", t);     
-
+`
 ## Read Dweet - Under construction :)
 `void ZCloud::retrieveDweet()`
