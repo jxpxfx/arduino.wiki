@@ -32,7 +32,7 @@ void ZCloud::updateDweet(String tsData)
 
 ##How to update thingspeak:
 void ZCloud::updateThingspeak(String tsData)
-`
+
     String tsData = "field1=";
     tsData += isMotionDetected;
     tsData += "&field2=";
@@ -42,7 +42,7 @@ void ZCloud::updateThingspeak(String tsData)
     tsData += "&field4=";
     tsData += millis();
     zcloud.updateThingspeak(tsData);
-`
+
 
 ##How to update maker channel:
 void ZCloud::updateMakerChannel(bool isFirstTime, String event, float t)
@@ -50,9 +50,9 @@ bool isFirstTime - will be depreacted
 String event - the string for the event
 float t - not being used
 
-`
+
     zcloud.updateMakerChannel(false, "motion_started", t);     
-`
+
 ## Read Dweet - Under construction :)
 `
     void ZCloud::retrieveDweet()`
