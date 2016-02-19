@@ -1,5 +1,7 @@
 //Configuration File Sample
 `
+
+
     //For this version, the zcloud will cycle through 3 networks in sequence trying to connect
     char* ssid[]     = {"network1","network2","network3"};
     char* password[] = {"pass1","pass2","pass3"};
