@@ -1,6 +1,4 @@
 ##Configuration File Sample
-`
-
 
     //For this version, the zcloud will cycle through 3 networks in sequence trying to connect
     char* ssid[]     = {"network1","network2","network3"};
@@ -17,11 +15,11 @@
     
     //dweet id that will be used to read data
     char* dweetThingRead = "dweetThingRead ";
-`
+
 
 ## How to update dweet:
 void ZCloud::updateDweet(String tsData)
-`
+
     String tsData = "isMotionDetected=";
     tsData += isMotionDetected;
     tsData += "&temperature=";
@@ -31,7 +29,7 @@ void ZCloud::updateDweet(String tsData)
     tsData += "&millis=";
     tsData += millis();
     zcloud.updateDweet(tsData);
-`
+
 ##How to update thingspeak:
 void ZCloud::updateThingspeak(String tsData)
 `
