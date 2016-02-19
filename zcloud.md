@@ -45,11 +45,11 @@ void ZCloud::updateThingspeak(String tsData)
 
 
 ##How to update maker channel:
-void ZCloud::updateMakerChannel(bool isFirstTime, String event, float t)
 bool isFirstTime - will be depreacted
 String event - the string for the event
 float t - not being used
 
+void ZCloud::updateMakerChannel(bool isFirstTime, String event, float t)
 
     zcloud.updateMakerChannel(false, "motion_started", t);     
 
